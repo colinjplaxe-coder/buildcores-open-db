@@ -4,7 +4,7 @@
   "color": ["WHITE"],
   "lighting": ["ARGB"],
   "quantity": 1,
-  "min_airflow": 7886,
+  "min_airflow": 78.86,
   "min_noise_level": 33.8,
   "pwm": true,
   "led": "Addressable RGB",
